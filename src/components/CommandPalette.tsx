@@ -6,7 +6,6 @@ import {
   Github,
   Linkedin,
   Search,
-  Sparkles,
   User,
   Layers,
   Cpu,
@@ -18,11 +17,10 @@ import { PROFILE } from '../data/portfolio';
 interface CommandPaletteProps {
   open: boolean;
   onClose: () => void;
-  onOpenRag: () => void;
   onCopyEmail: () => void;
 }
 
-export function CommandPalette({ open, onClose, onOpenRag, onCopyEmail }: CommandPaletteProps) {
+export function CommandPalette({ open, onClose, onCopyEmail }: CommandPaletteProps) {
   const [query, setQuery] = useState('');
 
   useEffect(() => {
@@ -56,14 +54,6 @@ export function CommandPalette({ open, onClose, onOpenRag, onCopyEmail }: Comman
       },
     },
     { label: 'Go to Contact', icon: Mail, run: () => jumpTo('contact') },
-    {
-      label: "Open Harshit's RAG AI",
-      icon: Sparkles,
-      run: () => {
-        onClose();
-        onOpenRag();
-      },
-    },
     {
       label: 'Copy Email Address',
       icon: Copy,

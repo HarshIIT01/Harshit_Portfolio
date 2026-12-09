@@ -15,16 +15,12 @@ import { PROFILE, type Project } from './data/portfolio';
 const CaseStudyModal = lazy(() =>
   import('./components/CaseStudyModal').then((m) => ({ default: m.CaseStudyModal }))
 );
-const RagChatDrawer = lazy(() =>
-  import('./components/RagChatDrawer').then((m) => ({ default: m.RagChatDrawer }))
-);
 const CommandPalette = lazy(() =>
   import('./components/CommandPalette').then((m) => ({ default: m.CommandPalette }))
 );
 
 export function App() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [ragOpen, setRagOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -52,10 +48,10 @@ export function App() {
       <div className="bg-grid-pattern relative min-h-screen overflow-x-hidden bg-[#06080d] text-slate-100">
         <NeuralCanvas />
 
-        <Navbar onOpenCommand={() => setCmdOpen(true)} onOpenRag={() => setRagOpen(true)} />
+        <Navbar onOpenCommand={() => setCmdOpen(true)} />
 
         <main>
-          <Hero onOpenRag={() => setRagOpen(true)} />
+          <Hero />
           <AboutBento />
           <SkillsSection />
           <ProjectsSection onSelectProject={setSelectedProject} />
@@ -105,12 +101,10 @@ export function App() {
           {selectedProject && (
             <CaseStudyModal project={selectedProject} onClose={() => setSelectedProject(null)} />
           )}
-          {ragOpen && <RagChatDrawer open={ragOpen} onClose={() => setRagOpen(false)} />}
           {cmdOpen && (
             <CommandPalette
               open={cmdOpen}
               onClose={() => setCmdOpen(false)}
-              onOpenRag={() => setRagOpen(true)}
               onCopyEmail={copyEmail}
             />
           )}

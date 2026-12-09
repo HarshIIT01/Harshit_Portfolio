@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Command, FileText, Menu, Sparkles, X } from 'lucide-react';
+import { Command, FileText, Menu, X } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
 interface NavbarProps {
   onOpenCommand: () => void;
-  onOpenRag: () => void;
 }
 
 const NAV_ITEMS = [
@@ -16,7 +15,7 @@ const NAV_ITEMS = [
   { id: 'contact', label: 'Contact' },
 ];
 
-export function Navbar({ onOpenCommand, onOpenRag }: NavbarProps) {
+export function Navbar({ onOpenCommand }: NavbarProps) {
   const [active, setActive] = useState('hero');
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -95,15 +94,6 @@ export function Navbar({ onOpenCommand, onOpenRag }: NavbarProps) {
           >
             <Command className="h-3.5 w-3.5 text-cyan-400" />
             <span className="font-mono-code">Ctrl K</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={onOpenRag}
-            className="flex items-center gap-1.5 rounded-xl border border-violet-400/30 bg-violet-500/15 px-3 py-1.5 text-xs font-medium text-violet-200 transition hover:border-violet-400/60 hover:bg-violet-500/25"
-          >
-            <Sparkles className="h-3.5 w-3.5 text-violet-300" />
-            <span>RAG AI</span>
           </button>
 
           <a

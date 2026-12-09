@@ -1,13 +1,9 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, FileText, Github, Linkedin, Sparkles, Terminal } from 'lucide-react';
+import { ArrowRight, FileText, Github, Linkedin, Terminal } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
-interface HeroProps {
-  onOpenRag: () => void;
-}
-
-export function Hero({ onOpenRag }: HeroProps) {
+export function Hero() {
   const [roleIdx, setRoleIdx] = useState(0);
   const [displayed, setDisplayed] = useState('');
   const [deleting, setDeleting] = useState(false);
@@ -100,21 +96,12 @@ export function Hero({ onOpenRag }: HeroProps) {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
 
-            <button
-              type="button"
-              onClick={onOpenRag}
-              className="inline-flex items-center gap-2 rounded-xl border border-violet-400/35 bg-violet-500/15 px-4 py-2.5 text-sm font-semibold text-violet-200 transition hover:border-violet-400/60 hover:bg-violet-500/25"
-            >
-              <Sparkles className="h-4 w-4 text-violet-300" />
-              <span>Ask RAG AI</span>
-            </button>
-
             <a
               href="#terminal"
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/70 px-4 py-2.5 text-sm font-medium text-slate-200 transition hover:border-cyan-400/40 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-xl border border-violet-400/35 bg-violet-500/15 px-4 py-2.5 text-sm font-semibold text-violet-200 transition hover:border-violet-400/60 hover:bg-violet-500/25"
             >
-              <Terminal className="h-4 w-4 text-cyan-400" />
-              <span>Terminal</span>
+              <Terminal className="h-4 w-4 text-violet-300" />
+              <span>Open Terminal</span>
             </a>
 
             <a
