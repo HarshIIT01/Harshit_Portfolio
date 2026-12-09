@@ -52,10 +52,10 @@ export function App() {
 
         <main>
           <Hero />
+          <InteractiveTerminal />
           <AboutBento />
           <SkillsSection />
           <ProjectsSection onSelectProject={setSelectedProject} />
-          <InteractiveTerminal />
           <ContactSection onCopyEmail={copyEmail} />
         </main>
 

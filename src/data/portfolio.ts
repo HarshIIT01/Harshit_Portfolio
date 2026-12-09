@@ -71,7 +71,7 @@ export const PROFILE = {
     'Building intelligent, scalable AI & fullstack systems — from spacecraft anomaly detection digital twins and AML intelligence platforms to high-precision bond pricing engines and edge-vision pipelines.',
   bioParagraphs: [
     "I'm an AI/ML and Fullstack Engineer pursuing my B.Tech in Computer Science (Artificial Intelligence & Machine Learning) at Vellore Institute of Technology, Chennai. I focus on creating intelligent, scalable systems that solve real-world problems — not just notebooks, but complete deployable solutions.",
-    'My work spans Deep Learning, Explainable AI, RAG/GenAI workflows, Computer Vision, NLP, and production Fullstack engineering — from multi-modal spacecraft telemetry digital twins and AML compliance intelligence dashboards to deterministic FinTech engines and secure ML model registries.',
+    'My work spans Deep Learning, Explainable AI, GenAI workflows, Computer Vision, NLP, and production Fullstack engineering — from multi-modal spacecraft telemetry digital twins and AML compliance intelligence dashboards to deterministic FinTech engines and secure ML model registries.',
     'During my research internship at IIT Patna under Dr. Somanath Pradhan, I worked on Deep Learning-based Spacecraft Anomaly Detection, strengthening my foundation in experimental rigor, academic documentation, and production-grade ML research.',
   ],
 };
@@ -82,7 +82,7 @@ export const EDUCATION = {
   period: '2023 – 2027 · Expected Graduation',
   highlights: [
     'Core focus in Deep Learning, Linear Algebra, Probability & Statistics',
-    'Applied research across Explainable AI (XAI), NLP, RAG & Computer Vision',
+    'Applied research across Explainable AI (XAI), NLP & Computer Vision',
   ],
 };
 
