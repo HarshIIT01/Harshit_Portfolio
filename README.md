@@ -23,18 +23,3 @@ A modern, high-contrast AI/ML engineering portfolio built with **React 19**, **T
 - **Animations**: Framer Motion
 - **Icons**: Lucide React
 
----
-
-## Local Development
-
-```bash
-npm install
-npm run dev
-```
-
-To build and preview the production bundle:
-
-```bash
-npm run build
-npm run preview
-```
