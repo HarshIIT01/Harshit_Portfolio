@@ -414,31 +414,3 @@ export const PROJECTS: Project[] = [
     },
   },
 ];
-
-export const AI_KB: Array<{ keywords: string[]; answer: string }> = [
-  {
-    keywords: ['project', 'built', 'work', 'portfolio', 'github', 'repo'],
-    answer:
-      'Harshit has built 8 AI/ML and Fullstack systems on GitHub (github.com/HarshIIT01), including: Spacecraft Anomaly Detection Digital Twin (GNN-VAE F1=0.971), Aegis AML Intelligence Platform, YieldForge Bond Pricing Engine, Secure AI Model Registry, Real-Time YOLOv8 Object Detection (91% Acc, 30 FPS), Hinglish-to-Devanagari Transliteration Engine (88.1%), Society Maintenance Tracker, and Electricity Consumption Prediction.',
-  },
-  {
-    keywords: ['iit', 'patna', 'intern', 'research', 'somanath'],
-    answer:
-      'At IIT Patna, Harshit worked as a Research Intern under Dr. Somanath Pradhan on "Anomaly Detection in Spacecraft Using Deep Learning." His GNN-VAE model reached F1 = 0.971 and multi-modal fusion reduced detection delay from 5.2 to 3.1 steps.',
-  },
-  {
-    keywords: ['skill', 'stack', 'tech', 'python', 'pytorch', 'tensorflow', 'fastapi', 'react'],
-    answer:
-      'His stack spans Python, TypeScript/React, FastAPI, Flask, Express, PostgreSQL, TensorFlow, PyTorch, Scikit-learn, YOLOv8, Transformers, and Docker — specializing in Deep Learning, Explainable AI (XAI), GenAI/AML workflows, Computer Vision, and NLP.',
-  },
-  {
-    keywords: ['education', 'vit', 'college', 'degree', 'cgpa', 'study'],
-    answer:
-      'Harshit is pursuing a B.Tech in Computer Science (AI & Machine Learning) at VIT Chennai (2023–2027), building strong foundations in Deep Learning, Linear Algebra, Statistics, and production ML systems.',
-  },
-  {
-    keywords: ['contact', 'collab', 'hire', 'email', 'phone', 'reach', 'linkedin'],
-    answer:
-      'You can reach Harshit at harshit.goswami.engg@gmail.com or +91 99285 73740. His GitHub is github.com/HarshIIT01 and LinkedIn is linkedin.com/in/harshit-g-625987280. He is actively open to AI/ML & Fullstack internships and research collaborations!',
-  },
-];

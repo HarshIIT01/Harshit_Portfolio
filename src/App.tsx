@@ -8,14 +8,15 @@ import { Hero } from './components/Hero';
 import { AboutBento } from './components/AboutBento';
 import { SkillsSection } from './components/SkillsSection';
 import { ProjectsSection } from './components/ProjectsSection';
+import { InteractiveTerminal } from './components/InteractiveTerminal';
 import { ContactSection } from './components/ContactSection';
 import { PROFILE, type Project } from './data/portfolio';
 
 const CaseStudyModal = lazy(() =>
   import('./components/CaseStudyModal').then((m) => ({ default: m.CaseStudyModal }))
 );
-const AIAssistantDrawer = lazy(() =>
-  import('./components/AIAssistantDrawer').then((m) => ({ default: m.AIAssistantDrawer }))
+const RagChatDrawer = lazy(() =>
+  import('./components/RagChatDrawer').then((m) => ({ default: m.RagChatDrawer }))
 );
 const CommandPalette = lazy(() =>
   import('./components/CommandPalette').then((m) => ({ default: m.CommandPalette }))
@@ -23,7 +24,7 @@ const CommandPalette = lazy(() =>
 
 export function App() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [aiOpen, setAiOpen] = useState(false);
+  const [ragOpen, setRagOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -51,13 +52,14 @@ export function App() {
       <div className="bg-grid-pattern relative min-h-screen overflow-x-hidden bg-[#06080d] text-slate-100">
         <NeuralCanvas />
 
-        <Navbar onOpenCommand={() => setCmdOpen(true)} onOpenAI={() => setAiOpen(true)} />
+        <Navbar onOpenCommand={() => setCmdOpen(true)} onOpenRag={() => setRagOpen(true)} />
 
         <main>
-          <Hero onOpenAI={() => setAiOpen(true)} />
+          <Hero onOpenRag={() => setRagOpen(true)} />
           <AboutBento />
           <SkillsSection />
           <ProjectsSection onSelectProject={setSelectedProject} />
+          <InteractiveTerminal />
           <ContactSection onCopyEmail={copyEmail} />
         </main>
 
@@ -103,12 +105,12 @@ export function App() {
           {selectedProject && (
             <CaseStudyModal project={selectedProject} onClose={() => setSelectedProject(null)} />
           )}
-          {aiOpen && <AIAssistantDrawer open={aiOpen} onClose={() => setAiOpen(false)} />}
+          {ragOpen && <RagChatDrawer open={ragOpen} onClose={() => setRagOpen(false)} />}
           {cmdOpen && (
             <CommandPalette
               open={cmdOpen}
               onClose={() => setCmdOpen(false)}
-              onOpenAI={() => setAiOpen(true)}
+              onOpenRag={() => setRagOpen(true)}
               onCopyEmail={copyEmail}
             />
           )}

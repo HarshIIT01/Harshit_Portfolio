@@ -5,17 +5,18 @@ import { PROFILE } from '../data/portfolio';
 
 interface NavbarProps {
   onOpenCommand: () => void;
-  onOpenAI: () => void;
+  onOpenRag: () => void;
 }
 
 const NAV_ITEMS = [
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
+  { id: 'terminal', label: 'Terminal' },
   { id: 'contact', label: 'Contact' },
 ];
 
-export function Navbar({ onOpenCommand, onOpenAI }: NavbarProps) {
+export function Navbar({ onOpenCommand, onOpenRag }: NavbarProps) {
   const [active, setActive] = useState('hero');
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -98,11 +99,11 @@ export function Navbar({ onOpenCommand, onOpenAI }: NavbarProps) {
 
           <button
             type="button"
-            onClick={onOpenAI}
+            onClick={onOpenRag}
             className="flex items-center gap-1.5 rounded-xl border border-violet-400/30 bg-violet-500/15 px-3 py-1.5 text-xs font-medium text-violet-200 transition hover:border-violet-400/60 hover:bg-violet-500/25"
           >
             <Sparkles className="h-3.5 w-3.5 text-violet-300" />
-            <span>Ask AI</span>
+            <span>RAG AI</span>
           </button>
 
           <a

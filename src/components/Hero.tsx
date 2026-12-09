@@ -4,10 +4,10 @@ import { ArrowRight, FileText, Github, Linkedin, Sparkles, Terminal } from 'luci
 import { PROFILE } from '../data/portfolio';
 
 interface HeroProps {
-  onOpenAI: () => void;
+  onOpenRag: () => void;
 }
 
-export function Hero({ onOpenAI }: HeroProps) {
+export function Hero({ onOpenRag }: HeroProps) {
   const [roleIdx, setRoleIdx] = useState(0);
   const [displayed, setDisplayed] = useState('');
   const [deleting, setDeleting] = useState(false);
@@ -102,12 +102,20 @@ export function Hero({ onOpenAI }: HeroProps) {
 
             <button
               type="button"
-              onClick={onOpenAI}
+              onClick={onOpenRag}
               className="inline-flex items-center gap-2 rounded-xl border border-violet-400/35 bg-violet-500/15 px-4 py-2.5 text-sm font-semibold text-violet-200 transition hover:border-violet-400/60 hover:bg-violet-500/25"
             >
               <Sparkles className="h-4 w-4 text-violet-300" />
-              <span>Ask AI</span>
+              <span>Ask RAG AI</span>
             </button>
+
+            <a
+              href="#terminal"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/70 px-4 py-2.5 text-sm font-medium text-slate-200 transition hover:border-cyan-400/40 hover:text-white"
+            >
+              <Terminal className="h-4 w-4 text-cyan-400" />
+              <span>Terminal</span>
+            </a>
 
             <a
               href={PROFILE.resumeUrl}

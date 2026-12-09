@@ -11,17 +11,18 @@ import {
   Layers,
   Cpu,
   Mail,
+  Terminal,
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
 interface CommandPaletteProps {
   open: boolean;
   onClose: () => void;
-  onOpenAI: () => void;
+  onOpenRag: () => void;
   onCopyEmail: () => void;
 }
 
-export function CommandPalette({ open, onClose, onOpenAI, onCopyEmail }: CommandPaletteProps) {
+export function CommandPalette({ open, onClose, onOpenRag, onCopyEmail }: CommandPaletteProps) {
   const [query, setQuery] = useState('');
 
   useEffect(() => {
@@ -46,13 +47,21 @@ export function CommandPalette({ open, onClose, onOpenAI, onCopyEmail }: Command
     { label: 'Go to About & IIT Patna Research', icon: User, run: () => jumpTo('about') },
     { label: 'Go to Skills & Tech Stack', icon: Cpu, run: () => jumpTo('skills') },
     { label: 'Go to AI/ML Projects', icon: Layers, run: () => jumpTo('projects') },
+    {
+      label: 'Open Interactive Terminal',
+      icon: Terminal,
+      run: () => {
+        jumpTo('terminal');
+        setTimeout(() => document.getElementById('terminal-input')?.focus(), 450);
+      },
+    },
     { label: 'Go to Contact', icon: Mail, run: () => jumpTo('contact') },
     {
-      label: "Ask Harshit's Portfolio AI",
+      label: "Open Harshit's RAG AI",
       icon: Sparkles,
       run: () => {
         onClose();
-        onOpenAI();
+        onOpenRag();
       },
     },
     {
