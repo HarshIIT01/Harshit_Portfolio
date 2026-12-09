@@ -4,6 +4,11 @@ Thumbs.db
 ehthumbs.db
 [Dd]esktop.ini
 
+# Dependencies & Build
+node_modules/
+dist/
+.vite/
+
 # Editor & IDE Configs
 .vscode/
 .idea/

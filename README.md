@@ -1,81 +1,40 @@
-# Harshit Goswami — AI/ML Portfolio Website
+# Harshit Goswami — AI/ML Portfolio (v2.0)
 
-A modern, responsive, and visually immersive personal portfolio website built for showcasing AI/ML projects, research experience, technical skills, and developer activity.
-
-This portfolio combines futuristic cyberpunk/glassmorphism UI design with interactive animations, project showcases, research achievements, and responsive layouts to establish a strong professional presence online.
+A modern, high-contrast AI/ML engineering portfolio built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide Icons**.
 
 ---
 
-## Project Structure
+## Key Features
 
-```text
-Harshit_Portfolio/
-├── .github/
-│   └── workflows/
-│       └── new_static.yml       
-├── assets/
-│   ├── css/
-│   │   └── style.css            
-│   ├── js/
-│   │   └── main.js              
-│   ├── images/
-│   │   ├── harshit-hero.png     
-│   │   └── harshit-secondary.png 
-│   └── icons/
-│       ├── github.png           
-│       ├── github-light.png     
-│       ├── linkedin.png         
-│       ├── email.png            
-│       └── phone.png            
-├── .gitignore                   
-├── index.html                  
-└── README.md                   
-```
-
----
-
-## Features
-
-- **Modern Futuristic UI/UX**: Dark mode aesthetic with cyber cyan and purple accents, glassmorphism cards, and radial glow effects.
-- **Interactive Hero Section**: 3D hexagon avatar frame with floating animation, animated typing tagline, and quick CTA links.
-- **AI/ML Project Showcase**: Interactive project cards with dynamic category filtering (Deep Learning, Machine Learning, NLP, Computer Vision, Web/Deployed).
-- **Interactive Case Study Modals**: Detailed popups highlighting the problem statement, technical approach, model architecture, and measurable results.
-- **Dynamic Skills & Progress Bars**: Animated expertise indicators triggered on scroll via Intersection Observer.
-- **Interactive AI Assistant Demo (Expandable)**: Built-in knowledge base with mock AI responses for quick visitor inquiries.
-- **Contact Form & Social Links**: One-click links for Email, Phone, GitHub, and LinkedIn, plus an integrated message form.
-- **Fully Responsive**: Optimized layout for desktop, tablets, and mobile devices.
-- **Zero Heavy Dependencies**: Built with pure HTML5, CSS3, and Vanilla JavaScript for ultra-fast load times.
+- **Interactive Neural Telemetry Canvas**: Lightweight, cursor-reactive particle mesh background in the hero viewport.
+- **Floating Glassmorphic Navbar + `Ctrl+K` Command Palette**: Smooth active-section tracking, instant keyboard navigation, quick email copy, and external links.
+- **Bento Grid Overview & IIT Patna Research Highlight**: Asymmetric Bento layout showcasing bio, VIT Chennai B.Tech (CSE AIML) background, and IIT Patna spacecraft anomaly detection research metrics.
+- **Interactive AI/ML Case Studies**: Mouse-tracking spotlight cards, animated category filter pills (`Deep Learning`, `Computer Vision`, `NLP`, `Machine Learning`, `Web / Deployed`), and detailed Case Study modals.
+- **Ask Harshit's AI Drawer**: Built-in portfolio knowledge-base assistant with quick prompts and instant responses.
+- **Automated GitHub Pages CI/CD**: Configured in `.github/workflows/new_static.yml` to build and deploy `./dist` on pushes to `main`.
 
 ---
 
 ## Tech Stack
 
-### Core Frontend
-- **HTML5**: Semantic and SEO-optimized markup.
-- **CSS3**: Custom properties (CSS variables), Flexbox, CSS Grid, Glassmorphism, and keyframe animations.
-- **JavaScript (ES6+)**: Vanilla JS for DOM manipulation, typing effects, modals, and observer animations.
+- **Framework**: React 19 + TypeScript
+- **Build Tool**: Vite 6
+- **Styling**: Tailwind CSS v4
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
 
 ---
 
-## Getting Started
+## Local Development
 
-### Prerequisites
-Any modern web browser (Google Chrome, Firefox, Safari, Edge).
+```bash
+npm install
+npm run dev
+```
 
----
+To build and preview the production bundle:
 
-## Deployment
-
-The repository includes a GitHub Actions workflow (`.github/workflows/new_static.yml`) configured to automatically publish static content directly to **GitHub Pages** on every push to the `main` branch.
-
----
-
-## Contact & Connect
-
-**Harshit Goswami**  
-*AI/ML Engineer & Research Enthusiast*
-
-- **GitHub**: [github.com/HarshIIT01](https://github.com/HarshIIT01)
-- **LinkedIn**: [linkedin.com/in/harshit-g-625987280](https://www.linkedin.com/in/harshit-g-625987280/)
-- **Email**: [harshit.goswami.engg@gmail.com](mailto:harshit.goswami.engg@gmail.com)
-- **Phone**: +91 99285 73740
+```bash
+npm run build
+npm run preview
+```
